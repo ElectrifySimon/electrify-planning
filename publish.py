@@ -64,7 +64,10 @@ def build_template() -> Path:
                 display: flex; align-items: center; gap: 12px; margin: 0 0 22px;
                 padding-bottom: 18px; border-bottom: 1px solid var(--line);
             }
-            .gate-lockup img { display: block; height: 34px; width: auto; }
+            .gate-eyebrow {
+                font-size: 13px; font-weight: 800; letter-spacing: .18em;
+                color: var(--blue); text-transform: uppercase;
+            }
             .gate-lockup span {
                 font-size: 11px; font-weight: 700; letter-spacing: .14em;
                 text-transform: uppercase; color: var(--muted); margin-left: auto;
@@ -133,7 +136,7 @@ def build_template() -> Path:
         <div id="staticrypt_content" class="hidden gate-shell">
             <div class="gate-card">
                 <div class="gate-lockup">
-                    <img src="assets/irena-logo.png" alt="IRENA" width="132" height="35" />
+                    <span class="gate-eyebrow">IRENA</span>
                     <span>Report page</span>
                 </div>
                 <h1 class="gate-title">/*[|template_title|]*/0</h1>

@@ -7,21 +7,23 @@
 
   var UNITS = {fig1: 'GW', fig4: 'GW', fig13: 'TWh per day', fig14: 'W', fig19: 'index', fig23: 'index', fig5: 'MW'};
 
+  var CITATION = "IRENA (2026), Planning for electrification with renewables: The evolving role of electricity demand profiles, International Renewable Energy Agency, Abu Dhabi";
+
   var NOTES = {
     fig1: ['Every hour of 2024, in GW, or the daily mean on narrow screens. The winter peak and the summer trough set the capacity question.',
-           'Source: report data workbook, Figure 1. Germany, hourly resolved.'],
+           'Source: ' + CITATION + ', Figure 1. Germany, hourly resolved.'],
     fig4: ['One summer day in California, split by the source meeting residual demand. The midday dip is solar pushing conventional generation down.',
-           'Source: report data workbook, Figure 4, for 21 June 2024.'],
+           'Source: ' + CITATION + ', Figure 4, for 21 June 2024.'],
     fig13: ['Cooling demand by day of year for India in the 2050s, against total daily electricity demand. Bands show the model spread.',
-            'Source: report data workbook, Figure 13 (multi-model ensemble, high-emissions scenario).'],
+            'Source: ' + CITATION + ', Figure 13, multi-model ensemble, high-emissions scenario.'],
     fig14: ['Measured heat pump demand against the German standard load profile, averaged across the sample by hour of day.',
-            'Source: report data workbook, Figure 14, Lower Saxony households 2018 to 2020.'],
+            'Source: ' + CITATION + ', Figure 14, Lower Saxony households 2018 to 2020.'],
     fig19: ['Charging profiles by vehicle type. Trucks and light commercial vehicles charge late; two and three wheelers charge early.',
-            'Source: report data workbook, Figure 19.'],
+            'Source: ' + CITATION + ', Figure 19.'],
     fig23: ['Illustrative daily load curves for six industry sub-sectors.',
-            'Source: report data workbook, Figure 23.'],
+            'Source: ' + CITATION + ', Figure 23.'],
     fig5: ['Flexible power available upward and downward, by technology. Downward potential is larger for most options.',
-           'Source: report data workbook, Figure 5, EU-27 for 2030.']
+           'Source: ' + CITATION + ', Figure 5, EU-27 for 2030.']
   };
 
   function axisCommon(extra) {
