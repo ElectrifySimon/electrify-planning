@@ -33,12 +33,11 @@ a{color:var(--blue-ink)}
 /* header */
 .site-header{
   position:sticky; top:0; z-index:50;
-  background:rgba(245,247,250,.86);
-  backdrop-filter:saturate(180%) blur(12px);
+  background:transparent;
   border-bottom:1px solid transparent;
   transition:border-color .2s ease, background .2s ease;
 }
-.site-header.is-stuck{border-bottom-color:var(--line); background:rgba(255,255,255,.92)}
+.site-header.is-stuck{border-bottom-color:var(--line); background:rgba(245,247,250,.72); backdrop-filter:saturate(180%) blur(14px)}
 .nav-wrap{
   max-width:var(--wrap); margin:0 auto; padding:14px 28px;
   display:flex; align-items:center; gap:28px;
