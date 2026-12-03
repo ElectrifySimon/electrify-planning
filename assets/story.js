@@ -179,7 +179,7 @@
     };
     o.series = [
       {
-        name: 'Actual demand (GW)', type: 'line', showSymbol: false, smooth: false,
+        name: 'Actual demand', type: 'line', showSymbol: false, smooth: false,
         lineStyle: { width: 2.2, color: INK }, itemStyle: { color: INK }, data: vals
       },
       {
@@ -187,7 +187,7 @@
         lineStyle: { width: 2.4, color: BLUE }, itemStyle: { color: BLUE }, data: step
       }
     ];
-    o.series[1].name = 'Rebuilt as 32 slices (' + levels[0].toFixed(1) + ' GW highest)';
+    o.series[1].name = '32-slice reconstruction';
     o.legend = { top: 26, left: 10, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
       itemGap: 16, textStyle: { color: '#475569', fontSize: 11 }, padding: [3, 7],
       backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6 };
