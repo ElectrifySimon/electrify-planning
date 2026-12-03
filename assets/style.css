@@ -287,7 +287,8 @@ a{color:var(--blue-ink)}
 .act-figure{margin:34px 0 0; background:var(--surface); border:1px solid var(--line);
   border-radius:16px; padding:20px 20px 16px; box-shadow:var(--shadow)}
 .act-figure .chart{background:transparent; border:0; border-radius:0; padding:0; box-shadow:none}
-.act-figure .fig-title{margin:0 0 12px}
+.act-figure .fig-title{margin:0 0 3px}
+.act-figure .fig-unit{margin:0 0 14px; font-size:12.5px; color:#475569}
 .chart-sm{height:250px}
 .fig-title{font-size:15px; font-weight:700; color:#000; line-height:1.3; margin:0 0 2px}
 .fig-unit{font-size:12.5px; color:#475569; margin:2px 0 10px; max-width:80ch}
