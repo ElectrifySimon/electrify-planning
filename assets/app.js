@@ -92,7 +92,7 @@
         extraCssText: 'box-shadow:0 8px 24px -12px rgba(15,23,42,.3);border-radius:8px;'
       },
       legend: {
-        top: 8, left: 8, icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+        top: 26, left: 10, icon: 'roundRect', itemWidth: 9, itemHeight: 9,
         itemGap: 12, textStyle: { color: '#475569', fontSize: 11 },
         type: 'scroll', pageIconSize: 8, padding: [3, 7],
         backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6

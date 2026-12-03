@@ -97,7 +97,7 @@
       type: 'value', name: 'GW', nameTextStyle: { color: MUTED, fontSize: 11, padding: [0, 0, 0, -26] },
       axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: LINE } }
     };
-    o.legend = { top: 8, left: 8, type: 'scroll', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+    o.legend = { top: 26, left: 10, type: 'scroll', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
       itemGap: 12, textStyle: { color: '#475569', fontSize: 11 }, padding: [3, 7],
       backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6 };
     o.series = series;
@@ -181,7 +181,7 @@
       }
     ];
     o.series[1].name = 'Rebuilt as 32 slices (' + levels[0].toFixed(1) + ' GW highest)';
-    o.legend = { top: 8, left: 8, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+    o.legend = { top: 26, left: 10, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
       itemGap: 16, textStyle: { color: '#475569', fontSize: 11 }, padding: [3, 7],
       backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6 };
     mount('a5-slices', o);
