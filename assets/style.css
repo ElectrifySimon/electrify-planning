@@ -64,8 +64,6 @@ a{color:var(--blue-ink)}
   max-width:var(--wrap); margin:0 auto; padding:0 28px;
   display:grid; grid-template-columns:1.02fr .98fr; gap:56px; align-items:center;
 }
-.hero-grid::before{content:""; position:absolute; inset:-40px auto -40px 0; width:58%; z-index:-1;
-  background:linear-gradient(90deg, #fff 62%, rgba(255,255,255,0) 100%); pointer-events:none}
 .eyebrow{
   font-size:12px; letter-spacing:.18em; text-transform:uppercase;
   color:var(--blue); font-weight:700; margin:0 0 18px;
