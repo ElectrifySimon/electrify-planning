@@ -77,6 +77,7 @@
     }
     series.push({
       name: 'Demand', type: 'line', showSymbol: false, z: 5,
+      itemStyle: { color: INK },
       lineStyle: { width: 2, type: buildStep === 2 ? 'dashed' : 'solid', color: INK },
       data: rows.map(function (r) { return r[10]; })
     });
@@ -87,7 +88,7 @@
         data: rows.map(function (r) { return r[11]; })
       });
     }
-    var o = base({ left: 48, right: 22, top: 20, bottom: 34, containLabel: true });
+    var o = base({ left: 52, right: 24, top: 28, bottom: 34, containLabel: true });
     o.xAxis = {
       type: 'category', boundaryGap: false, data: rows.map(function (r) { return r[0] + ':00'; }),
       axisTick: { show: false }, axisLine: { lineStyle: { color: '#cbd5e1' } },
@@ -97,9 +98,9 @@
       type: 'value', name: 'GW', nameTextStyle: { color: MUTED, fontSize: 11, padding: [0, 0, 0, -26] },
       axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: LINE } }
     };
-    o.legend = { top: 26, left: 10, type: 'scroll', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+    o.legend = { top: 30, left: 10, type: 'scroll', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
       itemGap: 12, textStyle: { color: '#475569', fontSize: 11 }, padding: [3, 7],
-      backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6 };
+      backgroundColor: 'rgba(255,255,255,.92)', borderRadius: 6 };
     o.series = series;
     mount('a4-build', o);
   }
@@ -148,7 +149,7 @@
       for (j = 0; j < per && i * per + j < vals.length; j++) step.push(levels[i]);
     }
 
-    var o = base({ left: 48, right: 22, top: 20, bottom: 34, containLabel: true });
+    var o = base({ left: 52, right: 24, top: 28, bottom: 34, containLabel: true });
     o.tooltip = {
       trigger: 'axis', backgroundColor: '#0f172a', borderWidth: 0,
       textStyle: { color: '#fff', fontSize: 12 },
