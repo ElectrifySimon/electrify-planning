@@ -136,7 +136,6 @@ def build_template() -> Path:
         <div id="staticrypt_content" class="hidden gate-shell">
             <div class="gate-card">
                 <div class="gate-lockup">
-                    <span class="gate-eyebrow">IRENA</span>
                     <span>Report page</span>
                 </div>
                 <h1 class="gate-title">/*[|template_title|]*/0</h1>
