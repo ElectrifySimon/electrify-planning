@@ -266,3 +266,52 @@ a{color:var(--blue-ink)}
 .footgrid a:hover{text-decoration-thickness:2px}
 @media (max-width:980px){ .footgrid{grid-template-columns:1fr 1fr} }
 @media (max-width:620px){ .footgrid{grid-template-columns:1fr; gap:20px} }
+
+/* ------------------------------------------------------------------ acts */
+.act{padding:84px 0; border-top:1px solid transparent}
+.act-tint{background:var(--tint); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.act-grid{display:grid; grid-template-columns:132px minmax(0,1fr); gap:44px; align-items:start}
+.act-rail{position:sticky; top:84px}
+.act-num{
+  font-family:"JetBrains Mono",ui-monospace,monospace; font-size:13px; font-weight:500;
+  color:var(--blue); letter-spacing:.08em; margin:0 0 6px;
+}
+.act-kicker{
+  font-size:11.5px; letter-spacing:.18em; text-transform:uppercase; font-weight:700;
+  color:var(--muted); margin:0;
+}
+.act-body{min-width:0; max-width:74ch}
+.act-body h2{font-size:clamp(28px,3.1vw,40px); max-width:30ch; margin:0 0 18px}
+.act-lead{font-size:20px; line-height:1.55; color:var(--ink); font-weight:500; margin:0 0 20px; max-width:60ch}
+.act-body p{font-size:17.5px; max-width:66ch}
+.act-figure{margin:34px 0 0}
+.act-figure .chart{background:var(--surface); border:1px solid var(--line); border-radius:16px;
+  padding:14px 10px 6px; box-shadow:var(--shadow)}
+.chart-sm{height:250px}
+.fig-unit{font-size:14.5px; color:var(--muted); margin:12px 0 0; max-width:80ch}
+.fig-source{font-size:12.5px; color:var(--muted); margin:6px 0 0; max-width:80ch}
+.chart-step{display:flex; gap:8px; flex-wrap:wrap; margin:0 0 12px}
+.stepbtn{
+  font:inherit; font-size:13.5px; font-weight:500; color:var(--ink-2);
+  background:#fff; border:1px solid var(--line-2); border-radius:999px;
+  padding:8px 14px; cursor:pointer;
+}
+.stepbtn:hover{border-color:var(--ink-2)}
+.stepbtn.is-active{background:var(--ink); color:#fff; border-color:var(--ink)}
+.act-actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:30px}
+
+@media (max-width:900px){
+  .act{padding:56px 0}
+  .act-grid{grid-template-columns:1fr; gap:14px}
+  .act-rail{position:static; display:flex; align-items:baseline; gap:10px}
+  .act-num{margin:0}
+  .act-lead{font-size:18px}
+  .act-body p{font-size:17px}
+  .chart-sm{height:220px}
+}
+@media (max-width:560px){
+  .tab,.stepbtn{min-height:40px}
+  .act-body h2{font-size:26px}
+  .act-lead{font-size:17px}
+  .act-figure .chart{padding:10px 6px 4px}
+}
