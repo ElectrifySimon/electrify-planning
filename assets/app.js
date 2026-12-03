@@ -7,61 +7,61 @@
 
   var CITATION = "IRENA (2026), Planning for electrification with renewables: The evolving role of electricity demand profiles, International Renewable Energy Agency, Abu Dhabi";
 
-  /* head = what the chart means, in one declarative sentence.
+  /* head = the figure title, plain and descriptive.
      unit = what is measured, on which population, scientist style. */
   var META = {
     fig1: {
-      head: 'German demand more than doubles between its quietest and busiest hour, and the peak falls in winter.',
+      head: 'Hourly electricity demand, Germany, 2024.',
       unit: 'Hourly electricity demand (GW), Germany, 2024.',
       fig: 'Figure 1'
     },
     fig2: {
-      head: 'A week in June still moves 36 GW, so the annual average understates what the system has to meet.',
+      head: 'Electricity demand in a June week, Germany, 2024.',
       unit: 'Hourly electricity demand (GW), a week in June 2024.',
       fig: 'Figure 2'
     },
     fig3ldc: {
-      head: 'Wind and solar push residual demand close to zero for most of the year, but the hours near 70 GW still decide the fleet.',
+      head: 'Load duration curve of demand and residual demand, Germany, 2024.',
       unit: 'Load duration and residual load duration (GW), Germany, 2024, by hour of the year.',
       fig: 'Figure 3'
     },
     fig4: {
-      head: 'Solar empties the middle of the day, and the system has three hours to replace 157 GW as the sun sets.',
+      head: 'Demand, generation by source and residual demand, California, 21 June 2024.',
       unit: 'Residual demand by source (GW), California, 21 June 2024.',
       fig: 'Figure 4'
     },
     fig5: {
-      head: 'Flexibility covers 22% of EU peak demand upward and 17% downward, and most of it sits in vehicles and heating.',
+      head: 'Flexible capacity by technology, EU-27, 2030.',
       unit: 'Flexible power by technology (MW), EU-27, 2030.',
       fig: 'Figure 5'
     },
     fig13: {
-      head: 'Air conditioning carries 43% of India\'s daily demand in June, and almost none of it in winter.',
+      head: 'Daily electricity demand with and without air conditioning, India, 2050s.',
       unit: 'Daily electricity demand (TWh per day), India, 2050s, high-emissions case.',
       fig: 'Figure 13'
     },
     fig14: {
-      head: 'Heat pumps peak at five in the morning, four hours before the standard profile planners still use.',
+      head: 'Daily load profile of a heat pump household and the standard profile.',
       unit: 'Average household demand (W) by hour, Lower Saxony, 2018 to 2020.',
       fig: 'Figure 14'
     },
     fig17: {
-      head: 'Danish households take a steady 3 to 6% of their daily electricity in every hour, so the national profile stays flat.',
+      head: 'Share of daily electricity by hour, Danish households.',
       unit: 'Share of daily consumption per hour (%), Denmark, 2021 to 2023.',
       fig: 'Figure 17'
     },
     fig18: {
-      head: 'Data centre demand moves by 5% across the day, so the problem is volume, not shape.',
+      head: 'Data centre load profile by hour, five operating cases.',
       unit: 'Normalised demand by hour (share of daily total), five operating cases.',
       fig: 'Figure 18'
     },
     fig19: {
-      head: 'Cars charge at eight in the evening, trucks at ten and two-wheelers at midnight, so each fleet loads the grid at a different hour.',
+      head: 'Charging profile by hour, electric cars, trucks and two-wheelers.',
       unit: 'Normalised charging profile by vehicle class (index, 1 = daily peak).',
       fig: 'Figure 19'
     },
     fig23: {
-      head: 'Cement runs flat around the clock, while chemicals and aluminium swing by a factor of two.',
+      head: 'Industrial load profile by sub-sector.',
       unit: 'Illustrative load by sub-sector (index, 1 = annual average).',
       fig: 'Figure 23'
     }
@@ -303,7 +303,7 @@
     if (!opt) return;
     chart.setOption(opt, true);
     var m = META[key] || { head: '', unit: '', fig: '' };
-    document.getElementById('chartTitle').textContent = m.head;
+    document.getElementById('chartTitle').textContent = m.fig ? m.fig + '. ' + m.head : m.head;
     document.getElementById('chartUnit').textContent = m.unit;
     document.getElementById('chartSource').textContent = 'Source: ' + CITATION + ', ' + m.fig + '.';
   }
