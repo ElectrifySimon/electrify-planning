@@ -219,3 +219,13 @@ a{color:var(--blue-ink)}
   .steps li{grid-template-columns:1fr; gap:6px}
   .step-num{padding-top:0}
 }
+
+/* dashboard CTA */
+.cta-band{background:#0e1b2a; color:#fff; padding:46px 0}
+.cta-inner{display:flex; align-items:center; gap:36px; justify-content:space-between; flex-wrap:wrap}
+.cta-copy{max-width:56ch}
+.cta-band .label{color:#7dd3fc; margin:0 0 10px}
+.cta-band h2{font-size:26px; line-height:1.24; letter-spacing:-.015em; margin:0 0 10px; color:#fff}
+.cta-lede{font-size:15.5px; color:#cbd5e1; margin:0}
+.btn-lg{padding:13px 22px; font-size:15px; border-radius:10px; white-space:nowrap}
+@media (max-width:700px){ .cta-band{padding:34px 0} .cta-band h2{font-size:22px} }
