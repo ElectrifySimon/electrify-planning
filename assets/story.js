@@ -87,7 +87,7 @@
         data: rows.map(function (r) { return r[11]; })
       });
     }
-    var o = base({ left: 48, right: 22, top: 18, bottom: 56, containLabel: true });
+    var o = base({ left: 48, right: 22, top: 44, bottom: 30, containLabel: true });
     o.xAxis = {
       type: 'category', boundaryGap: false, data: rows.map(function (r) { return r[0] + ':00'; }),
       axisTick: { show: false }, axisLine: { lineStyle: { color: '#cbd5e1' } },
@@ -97,8 +97,8 @@
       type: 'value', name: 'GW', nameTextStyle: { color: MUTED, fontSize: 11, padding: [0, 0, 0, -26] },
       axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: LINE } }
     };
-    o.legend = { bottom: 0, type: 'scroll', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
-      itemGap: 10, textStyle: { color: MUTED, fontSize: 11 } };
+    o.legend = { top: 4, left: 2, type: 'scroll', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+      itemGap: 12, textStyle: { color: '#475569', fontSize: 11 } };
     o.series = series;
     mount('a4-build', o);
   }
@@ -147,7 +147,7 @@
       for (j = 0; j < per && i * per + j < vals.length; j++) step.push(levels[i]);
     }
 
-    var o = base({ left: 48, right: 22, top: 18, bottom: 40, containLabel: true });
+    var o = base({ left: 48, right: 22, top: 44, bottom: 30, containLabel: true });
     o.tooltip = {
       trigger: 'axis', backgroundColor: '#0f172a', borderWidth: 0,
       textStyle: { color: '#fff', fontSize: 12 },
@@ -171,7 +171,7 @@
     };
     o.series = [
       {
-        name: 'Hourly demand (GW), actual', type: 'line', showSymbol: false, smooth: false,
+        name: 'Actual demand (GW)', type: 'line', showSymbol: false, smooth: false,
         lineStyle: { width: 2.2, color: INK }, itemStyle: { color: INK }, data: vals
       },
       {
@@ -179,9 +179,9 @@
         lineStyle: { width: 2.4, color: BLUE }, itemStyle: { color: BLUE }, data: step
       }
     ];
-    o.series[1].name = 'Rebuilt from 32 slices, highest ' + levels[0].toFixed(1) + ' GW';
-    o.legend = { bottom: 0, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
-      itemGap: 14, textStyle: { color: '#475569', fontSize: 11.5 } };
+    o.series[1].name = 'Rebuilt as 32 slices (' + levels[0].toFixed(1) + ' GW highest)';
+    o.legend = { top: 4, left: 2, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+      itemGap: 16, textStyle: { color: '#475569', fontSize: 11 } };
     mount('a5-slices', o);
   }
 
