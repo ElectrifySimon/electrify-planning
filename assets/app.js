@@ -84,7 +84,7 @@
       color: PALETTE,
       textStyle: { fontFamily: 'Figtree, Helvetica Neue, Arial, sans-serif', color: INK },
       animationDuration: 450,
-      grid: { left: 20, right: 24, top: 46, bottom: 42, containLabel: true },
+      grid: { left: 20, right: 24, top: 20, bottom: 42, containLabel: true },
       tooltip: {
         trigger: 'axis', backgroundColor: '#fff', borderColor: LINE, borderWidth: 1,
         padding: [10, 12], textStyle: { color: INK, fontSize: 12.5 },
@@ -92,9 +92,10 @@
         extraCssText: 'box-shadow:0 8px 24px -12px rgba(15,23,42,.3);border-radius:8px;'
       },
       legend: {
-        top: 4, left: 2, icon: 'roundRect', itemWidth: 9, itemHeight: 9,
-        itemGap: 14, textStyle: { color: '#475569', fontSize: 11.5 },
-        type: 'scroll', pageIconSize: 9
+        top: 8, left: 8, icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+        itemGap: 12, textStyle: { color: '#475569', fontSize: 11 },
+        type: 'scroll', pageIconSize: 8, padding: [3, 7],
+        backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6
       }
     };
   }
