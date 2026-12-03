@@ -98,9 +98,15 @@
       type: 'value', name: 'GW', nameTextStyle: { color: MUTED, fontSize: 11, padding: [0, 0, 0, -26] },
       axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: LINE } }
     };
-    o.legend = { top: 30, left: 10, type: 'scroll', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
-      itemGap: 12, textStyle: { color: '#475569', fontSize: 11 }, padding: [3, 7],
-      backgroundColor: 'rgba(255,255,255,.92)', borderRadius: 6 };
+    var phone = window.innerWidth < 760;
+    o.grid.top = phone ? 28 : 42;
+    o.legend = phone
+      ? { top: 26, left: 8, type: 'scroll', icon: 'roundRect', itemWidth: 8, itemHeight: 8, itemGap: 8,
+          textStyle: { color: '#475569', fontSize: 9.5 }, padding: [2, 6],
+          backgroundColor: 'rgba(255,255,255,.92)', borderRadius: 6, pageIconSize: 7 }
+      : { top: 26, left: 10, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9, itemGap: 10,
+          textStyle: { color: '#475569', fontSize: 10 }, padding: [3, 8],
+          backgroundColor: 'rgba(255,255,255,.92)', borderRadius: 6 };
     o.series = series;
     mount('a4-build', o);
   }
