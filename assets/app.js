@@ -11,58 +11,58 @@
      unit = what is measured, on which population, scientist style. */
   var META = {
     fig1: {
-      head: 'Hourly electricity demand, Germany, 2024.',
-      unit: 'Hourly electricity demand (GW), Germany, 2024.',
+      head: 'Hourly electricity demand, Germany',
+      unit: 'Gigawatts, hourly, 2024.',
       fig: 'Figure 1'
     },
     fig2: {
-      head: 'Electricity demand in a June week, Germany, 2024.',
-      unit: 'Hourly electricity demand (GW), a week in June 2024.',
+      head: 'Electricity demand in a June week, Germany',
+      unit: 'Gigawatts, hourly, one week in June 2024.',
       fig: 'Figure 2'
     },
     fig3ldc: {
-      head: 'Load duration curve of demand and residual demand, Germany, 2024.',
-      unit: 'Load duration and residual load duration (GW), Germany, 2024, by hour of the year.',
+      head: 'Load duration of demand and residual demand, Germany',
+      unit: 'Gigawatts across 8,784 hours, sorted from highest, 2024.',
       fig: 'Figure 3'
     },
     fig4: {
-      head: 'Demand, generation by source and residual demand, California, 21 June 2024.',
-      unit: 'Residual demand by source (GW), California, 21 June 2024.',
+      head: 'Demand, generation by source and residual demand, California',
+      unit: 'Gigawatts, hourly, 21 June 2024.',
       fig: 'Figure 4'
     },
     fig5: {
-      head: 'Flexible capacity by technology, EU-27, 2030.',
-      unit: 'Flexible power by technology (MW), EU-27, 2030.',
+      head: 'Flexible capacity by technology, EU-27',
+      unit: 'Megawatts, 2030.',
       fig: 'Figure 5'
     },
     fig13: {
-      head: 'Daily electricity demand with and without air conditioning, India, 2050s.',
-      unit: 'Daily electricity demand (TWh per day), India, 2050s, high-emissions case.',
+      head: 'Daily demand with and without air conditioning, India',
+      unit: 'Terawatt hours per day, 2050s, high-emissions case.',
       fig: 'Figure 13'
     },
     fig14: {
-      head: 'Daily load profile of a heat pump household and the standard profile.',
-      unit: 'Average household demand (W) by hour, Lower Saxony, 2018 to 2020.',
+      head: 'Heat pump household against the standard profile',
+      unit: 'Watts, average by hour, Lower Saxony, 2018 to 2020.',
       fig: 'Figure 14'
     },
     fig17: {
-      head: 'Share of daily electricity by hour, Danish households.',
-      unit: 'Share of daily consumption per hour (%), Denmark, 2021 to 2023.',
+      head: 'Share of daily electricity by hour, Danish households',
+      unit: 'Percentage of the daily total, 2021 to 2023.',
       fig: 'Figure 17'
     },
     fig18: {
-      head: 'Data centre load profile by hour, five operating cases.',
-      unit: 'Normalised demand by hour (share of daily total), five operating cases.',
+      head: 'Data centre load profile, five operating cases',
+      unit: 'Index of hourly demand, share of daily total.',
       fig: 'Figure 18'
     },
     fig19: {
-      head: 'Charging profile by hour, electric cars, trucks and two-wheelers.',
-      unit: 'Normalised charging profile by vehicle class (index, 1 = daily peak).',
+      head: 'Charging profile by hour, cars, trucks and two-wheelers',
+      unit: 'Index of charging, 1 = daily peak.',
       fig: 'Figure 19'
     },
     fig23: {
-      head: 'Industrial load profile by sub-sector.',
-      unit: 'Illustrative load by sub-sector (index, 1 = annual average).',
+      head: 'Industrial load profile by sub-sector',
+      unit: 'Index of load, 1 = annual average.',
       fig: 'Figure 23'
     }
   };
