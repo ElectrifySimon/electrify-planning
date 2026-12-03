@@ -190,7 +190,7 @@ a{color:var(--blue-ink)}
 .muted{color:var(--muted)}
 
 /* footer */
-.site-footer{border-top:1px solid var(--line); background:#fff; padding:34px 0}
+.site-footer{border-top:1px solid var(--line); background:#fff; padding:26px 0}
 .footer-grid{display:flex; align-items:center; gap:26px; flex-wrap:wrap; font-size:14px; color:var(--muted)}
 .footer-grid img{height:28px; width:auto}
 .footer-grid p{margin:0}
