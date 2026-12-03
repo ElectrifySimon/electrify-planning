@@ -303,9 +303,9 @@
     if (!opt) return;
     chart.setOption(opt, true);
     var m = META[key] || { head: '', unit: '', fig: '' };
-    document.getElementById('chartTitle').textContent = m.fig ? m.fig + '. ' + m.head : m.head;
+    document.getElementById('chartTitle').textContent = m.head;
     document.getElementById('chartUnit').textContent = m.unit;
-    document.getElementById('chartSource').textContent = 'Source: ' + CITATION + '.';
+    document.getElementById('chartSource').textContent = 'Source: ' + CITATION + ', ' + m.fig + '.';
   }
 
   document.addEventListener('DOMContentLoaded', function () {
