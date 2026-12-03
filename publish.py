@@ -223,11 +223,19 @@ def main() -> None:
     if dst_assets.exists():
         shutil.rmtree(dst_assets)
     shutil.copytree(SRC / "assets", dst_assets)
+
+    # machine-readable data beside the gated document
+    dst_data = HERE / "data"
+    if dst_data.exists():
+        shutil.rmtree(dst_data)
+    shutil.copytree(SRC / "data", dst_data)
+
     (HERE / ".nojekyll").write_text("")
 
     size = (HERE / "index.html").stat().st_size
     print(f"gated: {size} bytes")
     print("assets:", len(list(dst_assets.iterdir())))
+    print("data:", len(list(dst_data.iterdir())))
 
 
 if __name__ == "__main__":
