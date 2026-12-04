@@ -34,6 +34,7 @@
   function shareChart() {
     mount('a1-share', {
       textStyle: { fontFamily: FONT },
+      animation: true, animationDuration: 1100, animationEasing: 'cubicOut',
       grid: { left: 8, right: 20, top: 34, bottom: 8, containLabel: true },
       tooltip: { trigger: 'item', formatter: '{b}: {c}% of final energy', backgroundColor: '#0f172a',
         borderWidth: 0, textStyle: { color: '#fff', fontSize: 12 } },
@@ -214,16 +215,22 @@
       });
       residualChart();
     }
+    function start() {
+      if (done) return;
+      done = true;
+      timers.push(setTimeout(function () { step(1); }, 900));
+      timers.push(setTimeout(function () { step(2); }, 2600));
+    }
     var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting || done) return;
-        done = true;
-        timers.push(setTimeout(function () { step(1); }, 1100));
-        timers.push(setTimeout(function () { step(2); }, 2900));
-        io.disconnect();
-      });
-    }, { threshold: 0.35 });
+      es.forEach(function (e) { if (e.isIntersecting) start(); });
+    }, { threshold: 0.2, rootMargin: '0px 0px -10% 0px' });
     io.observe(fig);
+    function near() {
+      var r = fig.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.8 && r.bottom > 0) { start(); window.removeEventListener('scroll', near); }
+    }
+    window.addEventListener('scroll', near, { passive: true });
+    setTimeout(near, 1200);
     document.querySelectorAll('.stepbtn').forEach(function (b) {
       b.addEventListener('click', function () { timers.forEach(clearTimeout); });
     });
