@@ -12,6 +12,8 @@
   function base(grid) {
     return {
       textStyle: { fontFamily: FONT },
+      animation: true, animationDuration: 1250, animationDurationUpdate: 650,
+      animationEasing: 'cubicOut', animationEasingUpdate: 'cubicOut',
       grid: grid || { left: 46, right: 18, top: 26, bottom: 34, containLabel: true },
       tooltip: {
         trigger: 'axis', backgroundColor: '#0f172a', borderWidth: 0,
@@ -45,12 +47,13 @@
         splitLine: { lineStyle: { color: LINE } }
       },
       series: [{
-        type: 'bar', barWidth: '46%',
+        type: 'bar', barWidth: '46%', animationDelay: function (i) { return 220 + i * 260; },
         data: [
           { value: 23, itemStyle: { color: '#94a3b8' } },
           { value: 35, itemStyle: { color: BLUE } }
         ],
-        label: { show: true, position: 'top', color: INK, fontSize: 15, fontWeight: 700, formatter: '{c}%' },
+        label: { show: true, position: 'top', color: INK, fontSize: 15, fontWeight: 700, formatter: '{c}%',
+          animation: true, animationDuration: 400, animationDelay: 900 },
         itemStyle: { borderRadius: [4, 4, 0, 0] }
       }]
     });
@@ -69,6 +72,7 @@
         (function (i) {
           series.push({
             name: cols[i], type: 'line', stack: 'supply', showSymbol: false,
+            animationDelay: function (idx) { return 320 + Math.min(idx, 90) * 3; },
             lineStyle: { width: 0.6 }, areaStyle: { opacity: 0.82 },
             data: rows.map(function (r) { return r[i]; })
           });
@@ -77,6 +81,7 @@
     }
     series.push({
       name: 'Demand', type: 'line', showSymbol: false, z: 5,
+      animationDelay: function (idx) { return Math.min(idx, 90) * 2; },
       itemStyle: { color: INK },
       lineStyle: { width: 2, type: buildStep === 2 ? 'dashed' : 'solid', color: INK },
       data: rows.map(function (r) { return r[10]; })
@@ -84,6 +89,7 @@
     if (buildStep === 2) {
       series.push({
         name: 'Residual demand', type: 'line', showSymbol: false, z: 6,
+        animationDelay: function (idx) { return 980 + Math.min(idx, 90) * 2; },
         lineStyle: { width: 2.6, color: RED }, itemStyle: { color: RED },
         data: rows.map(function (r) { return r[11]; })
       });
@@ -99,14 +105,12 @@
       axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: LINE } }
     };
     var phone = window.innerWidth < 760;
-    o.grid.top = phone ? 28 : 42;
-    o.legend = phone
-      ? { top: 26, left: 8, type: 'scroll', icon: 'roundRect', itemWidth: 8, itemHeight: 8, itemGap: 8,
-          textStyle: { color: '#475569', fontSize: 9.5 }, padding: [2, 6],
-          backgroundColor: 'rgba(255,255,255,.92)', borderRadius: 6, pageIconSize: 7 }
-      : { top: 26, left: 10, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9, itemGap: 10,
-          textStyle: { color: '#475569', fontSize: 10 }, padding: [3, 8],
-          backgroundColor: 'rgba(255,255,255,.92)', borderRadius: 6 };
+    o.grid.top = phone ? 24 : 26;
+    o.grid.bottom = phone ? 62 : 52;
+    o.legend = { top: 'auto', bottom: 0, left: 'center', type: 'scroll',
+      icon: 'roundRect', itemWidth: 8, itemHeight: 8, itemGap: phone ? 8 : 12,
+      textStyle: { color: '#475569', fontSize: phone ? 9.5 : 10.5 },
+      padding: [2, 4], backgroundColor: 'transparent', borderWidth: 0, pageIconSize: 7 };
     o.series = series;
     mount('a4-build', o);
   }
@@ -188,10 +192,41 @@
       }
     ];
     o.series[1].name = '32-slice reconstruction';
-    o.legend = { top: 26, left: 10, type: 'plain', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
-      itemGap: 16, textStyle: { color: '#475569', fontSize: 11 }, padding: [3, 7],
-      backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6 };
+    o.grid.bottom = 54;
+    o.legend = { top: 'auto', bottom: 0, left: 'center', type: 'plain', icon: 'roundRect',
+      itemWidth: 9, itemHeight: 9, itemGap: 16, textStyle: { color: '#475569', fontSize: 11 },
+      padding: [2, 4], backgroundColor: 'transparent', borderWidth: 0 };
     mount('a5-slices', o);
+  }
+
+  /* walk 0 -> 1 -> 2 once, so the figure tells the story by itself */
+  function autoplay() {
+    var fig = document.getElementById('a4-build');
+    var btns = document.querySelectorAll('.stepbtn');
+    if (!fig || !('IntersectionObserver' in window)) return;
+    var done = false, timers = [];
+    function step(n) {
+      buildStep = n;
+      Array.prototype.forEach.call(btns, function (x) {
+        var on = Number(x.getAttribute('data-step')) === n;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      residualChart();
+    }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting || done) return;
+        done = true;
+        timers.push(setTimeout(function () { step(1); }, 1100));
+        timers.push(setTimeout(function () { step(2); }, 2900));
+        io.disconnect();
+      });
+    }, { threshold: 0.35 });
+    io.observe(fig);
+    document.querySelectorAll('.stepbtn').forEach(function (b) {
+      b.addEventListener('click', function () { timers.forEach(clearTimeout); });
+    });
   }
 
   /* ---------------------------------------------------------------- boot */
@@ -202,9 +237,9 @@
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { wireSteps(); drawAll(); });
+    document.addEventListener('DOMContentLoaded', function () { wireSteps(); drawAll(); autoplay(); });
   } else {
-    wireSteps(); drawAll();
+    wireSteps(); drawAll(); autoplay();
   }
 
   var t;

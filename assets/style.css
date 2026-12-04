@@ -323,3 +323,8 @@ a{color:var(--blue-ink)}
 /* source lines: one size everywhere, beats .act-body p */
 .act-body .fig-source, .act-body .chart-source, .act-figure .fig-source, .chart-shell .chart-source{
   font-size:11px; line-height:1.45; color:var(--muted)}
+
+/* sentence titles: room to breathe, claim first */
+.fig-title{max-width:62ch; font-size:16px; line-height:1.32; letter-spacing:-.012em}
+.chart-title{max-width:66ch}
+@media (max-width:760px){ .fig-title{font-size:14.5px; line-height:1.3} }

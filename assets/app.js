@@ -11,57 +11,57 @@
      unit = what is measured, on which population, scientist style. */
   var META = {
     fig1: {
-      head: 'Hourly electricity demand, Germany',
+      head: 'German demand runs from 37.7 GW to 81.5 GW across 8,784 hours, and the top of that range sets the fleet.',
       unit: 'Gigawatts, hourly, 2024.',
       fig: 'Figure 1'
     },
     fig2: {
-      head: 'Electricity demand in a June week, Germany',
+      head: 'In a single June week German demand moves across a 36 GW band, so the annual average tells a planner almost nothing.',
       unit: 'Gigawatts, hourly, one week in June 2024.',
       fig: 'Figure 2'
     },
     fig3ldc: {
-      head: 'Load duration of demand and residual demand, Germany',
+      head: 'Wind and solar push residual demand as low as 1.7 GW, yet for 99% of the year the system still serves more than 10 GW.',
       unit: 'Gigawatts across 8,784 hours, sorted from highest, 2024.',
       fig: 'Figure 3'
     },
     fig4: {
-      head: 'Demand, generation by source and residual demand, California',
+      head: 'California\'s demand peaks after the sun has gone, when wind and solar leave the residual to carry the evening.',
       unit: 'Gigawatts, hourly, 21 June 2024.',
       fig: 'Figure 4'
     },
     fig5: {
-      head: 'Flexible capacity by technology, EU-27',
+      head: 'Flexible capacity in the EU-27 reaches 164 GW upward and 130 GW downward by 2030, and it is not one technology.',
       unit: 'Megawatts, 2030.',
       fig: 'Figure 5'
     },
     fig13: {
-      head: 'Daily demand with and without air conditioning, India',
+      head: 'Air conditioning lifts India\'s daily demand through the afternoon and evening, and the peak arrives later than the solar output does.',
       unit: 'Terawatt hours per day, 2050s, high-emissions case.',
       fig: 'Figure 13'
     },
     fig14: {
-      head: 'Heat pump household against the standard profile',
+      head: 'A measured heat pump household departs from the standard load profile, so the shape a planner assumes is not the shape a house draws.',
       unit: 'Watts, average by hour, Lower Saxony, 2018 to 2020.',
       fig: 'Figure 14'
     },
     fig17: {
-      head: 'Share of daily electricity by hour, Danish households',
+      head: 'Danish households put 6% of their daily electricity into the evening peak and under 3% into the small hours.',
       unit: 'Percentage of the daily total, 2021 to 2023.',
       fig: 'Figure 17'
     },
     fig18: {
-      head: 'Data centre load profile, five operating cases',
+      head: 'Five data centre operating cases produce five different daily shapes, so the load follows the workload rather than the clock.',
       unit: 'Index of hourly demand, share of daily total.',
       fig: 'Figure 18'
     },
     fig19: {
-      head: 'Charging profile by hour, cars, trucks and two-wheelers',
+      head: 'Cars charge in the evening while trucks charge overnight, so the two fleets add to different hours of the peak.',
       unit: 'Index of charging, 1 = daily peak.',
       fig: 'Figure 19'
     },
     fig23: {
-      head: 'Industrial load profile by sub-sector',
+      head: 'Cement draws a flat load around the clock while chemicals double and other industry moves by a factor of three across the day.',
       unit: 'Index of load, 1 = annual average.',
       fig: 'Figure 23'
     }
@@ -83,8 +83,12 @@
     return {
       color: PALETTE,
       textStyle: { fontFamily: 'Figtree, Helvetica Neue, Arial, sans-serif', color: INK },
-      animationDuration: 450,
-      grid: { left: 20, right: 24, top: 20, bottom: 42, containLabel: true },
+      animation: true,
+      animationDuration: 1200,
+      animationDurationUpdate: 650,
+      animationEasing: 'cubicOut',
+      animationEasingUpdate: 'cubicOut',
+      grid: { left: 20, right: 24, top: 18, bottom: 56, containLabel: true },
       tooltip: {
         trigger: 'axis', backgroundColor: '#fff', borderColor: LINE, borderWidth: 1,
         padding: [10, 12], textStyle: { color: INK, fontSize: 12.5 },
@@ -92,10 +96,9 @@
         extraCssText: 'box-shadow:0 8px 24px -12px rgba(15,23,42,.3);border-radius:8px;'
       },
       legend: {
-        top: 26, left: 10, icon: 'roundRect', itemWidth: 9, itemHeight: 9,
-        itemGap: 12, textStyle: { color: '#475569', fontSize: 11 },
-        type: 'scroll', pageIconSize: 8, padding: [3, 7],
-        backgroundColor: 'rgba(255,255,255,.88)', borderRadius: 6
+        bottom: 2, left: 'center', icon: 'roundRect', itemWidth: 9, itemHeight: 9,
+        itemGap: 14, textStyle: { color: '#475569', fontSize: 11 },
+        type: 'scroll', pageIconSize: 8, padding: [2, 4], backgroundColor: 'transparent', borderWidth: 0
       }
     };
   }
@@ -106,7 +109,8 @@
       name: name, type: 'line', showSymbol: false, symbol: 'none',
       color: col, itemStyle: { color: col },
       lineStyle: { width: 2, color: col },
-      emphasis: { focus: 'series' }, data: data
+      emphasis: { focus: 'series' }, data: data,
+      animationDelay: function (idx) { return 90 * i + Math.min(idx, 60) * 2; }
     };
     return Object.assign(base, opts || {});
   }
