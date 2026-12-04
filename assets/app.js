@@ -184,17 +184,17 @@
       var cols = c.columns;
       o.xAxis = axisCommon({ type: 'category', boundaryGap: false,
         data: rows.map(function (r) { return r[0] + ':00'; }), splitLine: { show: false } });
-      o.yAxis = axisCommon({ type: 'value' });
+      o.yAxis = axisCommon({ type: 'value', min: 0, max: 50, interval: 10 });
       var series = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(function (ci) {
         return {
           name: cols[ci], type: 'line', stack: 'supply', showSymbol: false, symbol: 'none',
           lineStyle: { width: 0.8 }, areaStyle: { opacity: 0.85 }, emphasis: { focus: 'series' },
-          data: rows.map(function (r) { return r[ci]; })
+          data: rows.map(function (r) { return r[ci] * 0.1; })
         };
       });
-      series.push(line('Demand', rows.map(function (r) { return r[10]; }), 10,
+      series.push(line('Demand', rows.map(function (r) { return r[10] * 0.1; }), 10,
         { color: '#0f172a', lineStyle: { width: 2, type: 'dashed', color: '#0f172a' } }));
-      series.push(line('Residual demand', rows.map(function (r) { return r[11]; }), 11,
+      series.push(line('Residual demand', rows.map(function (r) { return r[11] * 0.1; }), 11,
         { color: '#b91c1c', lineStyle: { width: 2.6, color: '#b91c1c' } }));
       o.series = series;
     }
