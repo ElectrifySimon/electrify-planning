@@ -377,3 +377,9 @@ a{color:var(--blue-ink)}
 .hero .btn-tertiary{background:none; border:0; box-shadow:none; padding:0; margin:2px 0 0;
   color:var(--blue); font-weight:600; font-size:14.5px; text-decoration:underline; text-underline-offset:3px}
 .hero .btn-tertiary:hover{color:#0b5f86; background:none}
+
+/* matrix: absent driver shown as a quiet dot, not the word none */
+.m-dash::before{content:"\00b7"; color:#94a3b8; font-weight:700}
+/* numbered method list: the step numbers are the only markers */
+ol.steps{list-style:none; padding-left:0}
+.cite-apa{font-size:14px; line-height:1.6; color:var(--ink-2); margin:14px 0 12px; max-width:70ch}

@@ -75,7 +75,7 @@
             name: cols[i], type: 'line', stack: 'supply', showSymbol: false,
             animationDelay: function (idx) { return 320 + Math.min(idx, 90) * 3; },
             lineStyle: { width: 0.6 }, areaStyle: { opacity: 0.82 },
-            data: rows.map(function (r) { return r[i]; })
+            data: rows.map(function (r) { return r[i] * 0.1; })
           });
         })(ci);
       }
@@ -85,14 +85,14 @@
       animationDelay: function (idx) { return Math.min(idx, 90) * 2; },
       itemStyle: { color: INK },
       lineStyle: { width: 2, type: buildStep === 2 ? 'dashed' : 'solid', color: INK },
-      data: rows.map(function (r) { return r[10]; })
+      data: rows.map(function (r) { return r[10] * 0.1; })
     });
     if (buildStep === 2) {
       series.push({
         name: 'Residual demand', type: 'line', showSymbol: false, z: 6,
         animationDelay: function (idx) { return 980 + Math.min(idx, 90) * 2; },
         lineStyle: { width: 2.6, color: RED }, itemStyle: { color: RED },
-        data: rows.map(function (r) { return r[11]; })
+        data: rows.map(function (r) { return r[11] * 0.1; })
       });
     }
     var o = base({ left: 52, right: 24, top: 28, bottom: 34, containLabel: true });
@@ -102,7 +102,7 @@
       axisLabel: { color: MUTED, fontSize: 11, interval: 3 }
     };
     o.yAxis = {
-      type: 'value', name: 'GW', min: 0, max: 500, interval: 100,
+      type: 'value', name: 'GW', min: 0, max: 50, interval: 10,
       nameTextStyle: { color: MUTED, fontSize: 11, padding: [0, 0, 0, -26] },
       axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: LINE } }
     };

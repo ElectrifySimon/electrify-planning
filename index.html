@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=34">
+<link rel="stylesheet" href="assets/style.css?v=35">
 </head>
 <body id="top">
 
@@ -24,9 +24,10 @@
       <a href="#act-4">The grid</a>
       <a href="#act-5">Models</a>
       <a href="#act-6">Method</a>
+      <a href="#act-7">What changes</a>
       <a href="#citation">Citation</a>
     </nav>
-    <a class="nav-cta" href="#citation">Read the report</a>
+    <a class="nav-cta" href="https://www.irena.org/Publications/2026/Dec/Planning-for-electrification-with-renewables-The-evolving-role-of-electricity-demand-profiles" target="_blank" rel="noopener">Download the report (PDF)</a>
   </div>
 </header>
 
@@ -39,10 +40,10 @@
       <p class="eyebrow">IRENA &middot; December 2026</p>
       <h1 style="text-wrap:balance">Planning for electrification with renewables</h1>
       <p class="hero-sub">The evolving role of electricity demand profiles</p>
-      <p class="hero-lead">Two countries can need the same amount of electricity and still build completely different power systems. What separates them is the hour they need it, and those hours are shifting.</p>
+      <p class="hero-lead">Countries with comparable annual electricity demand can require fundamentally different power systems, because the hours in which that electricity is consumed differ. Electrification is changing those hours, and with them the capacity that long-term plans must provide.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#act-1">Read the analysis</a>
-        <a class="btn btn-ghost" href="https://electrifysimon.github.io/electrify-dashboard/" target="_blank" rel="noopener">Open the dashboard</a>
+        <a class="btn btn-ghost" href="https://electrifysimon.github.io/electrify-dashboard/" target="_blank" rel="noopener">Explore interactive data</a>
       </div>
     </div>
     <figure class="hero-art">
@@ -59,10 +60,10 @@
       <p class="act-kicker">The case</p>
     </aside>
     <div class="act-body">
-      <h2>Electrification changes the hour a country draws power, and that hour enters the capacity decision.</h2>
-      <p class="act-lead">Electricity's share of final energy rises from about 23% to 35% by 2035. The added electricity arrives at particular hours, and those hours need a different fleet.</p>
-      <p>A demand profile is the hourly shape behind an annual total. IRENA treats it as one of the main inputs to the long-term models that decide how much wind, solar, storage and transmission a country builds. Those models value a megawatt by when it can deliver, so a profile that is wrong in shape produces a plan that is wrong in cost.</p>
-      <p>Planners carry the supply side at hourly resolution because variable renewables forced them to. Demand often arrives as an annual figure with a growth rate attached, and as heating, transport and industry electrify, that flat line hides the load that sets the peak.</p>
+      <h2>Electrification changes when a country draws power, and that timing now enters the capacity decision.</h2>
+      <p class="act-lead">Electricity's share of final energy rises from approximately 23% in 2024 to 35% by 2035. The additional demand arrives in specific hours, and those hours determine the generation, storage and network capacity a system requires.</p>
+      <p>A demand profile is the hourly shape behind an annual total. IRENA treats it as a core input to the long-term models that determine investment in wind, solar, storage and transmission. Such models value capacity by when it can deliver, so a profile that misstates the shape produces a plan that misstates cost.</p>
+      <p>Planners already represent supply at hourly resolution, because variable renewables required it. Demand is often entered as an annual figure with a growth rate attached; as heating, transport and industry electrify, that approximation conceals the load that sets the peak.</p>
       <figure class="act-figure">
         <p class="fig-title">Electricity's share of final energy climbs from 23% to 35% by 2035, and the added load arrives in particular hours.</p>
         <p class="fig-unit">Share of final energy consumption (%), 2024 and projected 2035.</p>
@@ -83,17 +84,17 @@
       <p class="act-kicker">Drivers</p>
     </aside>
     <div class="act-body">
-      <h2>Technology, behaviour, flexibility and climate set the shape, and each sector weighs them differently.</h2>
-      <p class="act-lead">Four groups of drivers decide the shape, and their weight changes with the sector.</p>
-      <p>Buildings turn on all four. Which heating and cooling systems get electrified, when people run them, whether tariffs and smart devices move the load, and how extreme weather lands on the peak. Transport turns on three: which vehicles electrify, when they are driven, and whether charging is smart. Industry turns on technology and demand response, while behaviour and weather barely register in the evidence the report assembles.</p>
-      <p>A national average of these drivers misprices the peak. The same policy lever bends one sector's curve and leaves another flat.</p>
+      <h2>Four groups of drivers set demand profiles, and each sector weights them differently.</h2>
+      <p class="act-lead">Technological choice, social and behavioural factors, flexibility and climate act in combination, and their relative weight varies by end-use sector.</p>
+      <p>Buildings are exposed to all four: the pace at which heating and cooling electrify, the timing of use in residential and commercial premises, the reach of dynamic tariffs and smart devices, and the incidence of extreme weather. Transport responds to three: which modes electrify, when vehicles are used, and whether charging is managed. Industry responds to technology and demand response, while the evidence assembled in this report shows limited influence from behaviour and weather.</p>
+      <p>A single national average misrepresents the peak. The same policy instrument can alter one sector's curve and leave another unchanged.</p>
       <figure class="matrix-figure">
-        <p class="fig-title">Four drivers shape demand profiles, and buildings are the only sector where all four bite at once.</p>
+        <p class="fig-title">Four primary drivers shape electricity demand profiles, and the buildings sector is exposed to all four simultaneously.</p>
         <div class="matrix-scroll">
           <table class="matrix">
             <caption class="sr-only">Factors influencing electricity demand profiles in different end-use sectors, and their relative importance</caption>
             <thead><tr><th class="m-corner"></th><th scope="col">Technological choice</th><th scope="col">Social and behavioural factors</th><th scope="col">Flexibility</th><th scope="col">Climate and weather</th></tr></thead>
-            <tbody><tr><th scope="rowgroup" rowspan="2" class="m-sector">Buildings</th><td class="m-high">How much cooling and heating will be electrified?</td><td class="m-high">When and how will electric heating and cooling be used (i.e. residential versus commercial)?</td><td class="m-high">What is the extent of dynamic tariffs and smart devices?</td><td class="m-high">What is the impact of extreme weather events?</td></tr><tr><td class="m-high">What is the extent of data centre growth?</td><td class="m-high"><span class="m-dash">none</span></td><td class="m-high"><span class="m-dash">none</span></td><td class="m-high"><span class="m-dash">none</span></td></tr><tr><th scope="row" class="m-sector">Transport</th><td class="m-high">Which types of transport will be electrified?</td><td class="m-high">When and how will electric vehicles be used (i.e. vehicle mode)?</td><td class="m-high">What is the extent and type of smart charging?</td><td class="m-low"><span class="m-dash">none</span></td></tr><tr><th scope="row" class="m-sector">Industry</th><td class="m-high">What is the extent of electrification for process heat, steel, chemicals and cement?</td><td class="m-med"><span class="m-dash">none</span></td><td class="m-high">What is the extent of industrial demand response?</td><td class="m-low"><span class="m-dash">none</span></td></tr></tbody>
+            <tbody><tr><th scope="rowgroup" rowspan="2" class="m-sector">Buildings</th><td class="m-high">How much cooling and heating will be electrified?</td><td class="m-high">When and how will electric heating and cooling be used (i.e. residential versus commercial)?</td><td class="m-high">What is the extent of dynamic tariffs and smart devices?</td><td class="m-high">What is the impact of extreme weather events?</td></tr><tr><td class="m-high">What is the extent of data centre growth?</td><td class="m-high"><span class="m-dash" aria-label="not applicable"></span></td><td class="m-high"><span class="m-dash" aria-label="not applicable"></span></td><td class="m-high"><span class="m-dash" aria-label="not applicable"></span></td></tr><tr><th scope="row" class="m-sector">Transport</th><td class="m-high">Which types of transport will be electrified?</td><td class="m-high">When and how will electric vehicles be used (i.e. vehicle mode)?</td><td class="m-high">What is the extent and type of smart charging?</td><td class="m-low"><span class="m-dash" aria-label="not applicable"></span></td></tr><tr><th scope="row" class="m-sector">Industry</th><td class="m-high">What is the extent of electrification for process heat, steel, chemicals and cement?</td><td class="m-med"><span class="m-dash" aria-label="not applicable"></span></td><td class="m-high">What is the extent of industrial demand response?</td><td class="m-low"><span class="m-dash" aria-label="not applicable"></span></td></tr></tbody>
           </table>
         </div>
         <figcaption>
@@ -115,10 +116,10 @@
       <p class="act-kicker">The curves</p>
     </aside>
     <div class="act-body">
-      <h2>A country has a family of curves, and the plan has to survive the worst one.</h2>
-      <p class="act-lead">Germany in 2024 ran from 37.7 GW to 81.5 GW, and moved 36 GW inside a single June week. Neither number appears in an annual total.</p>
-      <p>Within one country the curve changes with the season and with the question asked of it. Danish households put 6% of daily electricity into the 18:00 hour, and a heat pump household draws 1.06 kW at five in the morning, hours before the standard profile peaks. Air conditioning carries 43% of Indian demand on the hottest day, data centres stay inside a 5% band all day, and cars put 43% of their charging into the evening peak.</p>
-      <p>The annual figure hides all of it. The peak is built from a handful of hours that behave nothing like the average, and electrification changes those hours first.</p>
+      <h2>A country's demand is a family of curves, and planning must cover the most demanding one.</h2>
+      <p class="act-lead">Germany's 2024 load profile ranges from 37.7 GW to 81.5 GW and moves within a 36 GW band in a single June week. Neither figure appears in an annual total.</p>
+      <p>Within one country the profile varies by season and by the question posed. Danish households place 6% of daily electricity consumption in the 18:00 hour, and a heat pump household draws 1.06 kW at 05:00, before the standard profile reaches its peak. Air conditioning accounts for 43% of India's electricity demand on the hottest day, data centres remain within a 5% band throughout the day, and passenger electric vehicles place 43% of their charging in the evening peak.</p>
+      <p>The annual figure conceals this variation. The peak is formed by a small number of hours that bear no resemblance to the average, and electrification alters those hours first.</p>
 
       <div class="chart-shell" id="profiles">
         <div class="chart-tabs" role="tablist" aria-label="Curves">
@@ -153,10 +154,10 @@
       <p class="act-kicker">The grid</p>
     </aside>
     <div class="act-body">
-      <h2>Wind and solar cut residual demand to 1.7 GW at their best hour, and 99% of the year still needs more than 10 GW.</h2>
-      <p class="act-lead">Residual demand is the load left once wind and solar have run. It decides how much dispatchable plant a system needs, and it is the number the annual total hides.</p>
-      <p>In Germany the residual falls to 1.7 GW in its best hour and sits above 10 GW for 99% of the year. A fleet sized on the average hour misses the condition that sets the requirement. In California on 21 June the residual climbs from 101.6 GW to 347.9 GW in nine hours, a 246 GW ramp that the evening has to absorb.</p>
-      <p>Flexibility is what the same system can shift. Across the EU-27 in 2030 the report counts 164 GW of upward response and 130 GW downward, or 22% and 17% of peak demand. Most of it sits in vehicles and electric heating, so the flexible resource and the new load are the same equipment.</p>
+      <h2>Wind and solar reduce residual demand to 1.7 GW at their best hour, while 99% of the year requires more than 10 GW.</h2>
+      <p class="act-lead">Residual demand is the load remaining once wind and solar generation has been dispatched. It determines the dispatchable capacity a system requires, and it is not visible in an annual total.</p>
+      <p>In Germany residual demand falls to 1.7 GW in its best hour and remains above 10 GW for 99% of the year. A fleet sized on the average hour would miss the condition that sets the requirement. In California on 21 June, residual demand rises from 10.2 GW to 34.8 GW over nine hours, a 24.6 GW ramp that the evening system must cover.</p>
+      <p>Flexibility is the capacity of the same system to shift that load. Across the EU-27 in 2030, IRENA identifies 164 GW of upward and 130 GW of downward response, equivalent to 22% and 17% of peak demand. Most of this potential is located in vehicles and electric heating, so the flexible resource and the new load are the same equipment.</p>
       <figure class="act-figure">
         <div class="chart-step" role="group" aria-label="Steps of the residual calculation">
           <button class="stepbtn is-active" data-step="0">1. Demand</button>
@@ -183,9 +184,9 @@
     </aside>
     <div class="act-body">
       <h2>Most long-term models compress a year of hours into 10 to 64 time slices, and the compression moves the peak.</h2>
-      <p class="act-lead">The report surveys how planning models carry a year of hours. The common answer is a small set of representative days, or a grid of time slices, typically between 10 and 64.</p>
-      <p>A standard year holds 8,760 hours, and 2024 held 8,784. Compression exists for computational reasons: a model that clears every hour for thirty years is expensive to solve, so planners trade resolution for a problem they can close. The cost is fidelity. Build a 32-slice year from four seasons, two day types and four blocks per day, and the German year flattens to 68.5 GW at its highest slice. The system met 81.5 GW on 10 July at 13:00. The 16% gap is the margin a planner would size peaking capacity and storage against.</p>
-      <p>The report names the risk in its own example: a peak can land in a slice that also contains quieter hours, and the average then stands in for the extreme. Its remedy is to keep the annual peak in a slice of its own and correct the rest of the profile for the demand that moves there.</p>
+      <p class="act-lead">This analysis surveys how planning models represent a year of hours. The common approach is a limited set of representative days, or a grid of time slices, typically between 10 and 64.</p>
+      <p>A standard year contains 8,760 hours; 2024 contained 8,784. Compression has a computational rationale: clearing every hour across a thirty-year horizon is costly, so resolution is traded for a tractable problem. The cost is fidelity. A 32-slice year built from four seasons, two day types and four blocks per day reduces the German peak to 68.5 GW at its highest slice, against 81.5 GW measured on 10 July at 13:00. The 16% difference is the margin against which peaking capacity and storage would be sized.</p>
+      <p>The report identifies the risk in its own example: a peak may fall within a slice that also contains quieter hours, so the average substitutes for the extreme. The recommended remedy is to reserve a dedicated slice for the annual peak and adjust the remainder of the profile for demand that shifts.</p>
       <figure class="act-figure">
         <p class="fig-title">Rebuilding the year from 32 slices shaves the peak from 81.5 GW to 68.5 GW, and the gap is what a coarse model hides.</p>
         <p class="fig-unit">Demand (GW) by hour of the year, sorted from highest, Germany, 2024.</p>
@@ -206,14 +207,14 @@
       <p class="act-kicker">Method</p>
     </aside>
     <div class="act-body">
-      <h2>Five things the report asks of a long-term model.</h2>
-      <p class="act-lead">Each ask changes how the profile enters the model, and each one is testable in the next planning round.</p>
+      <h2>Five methodological priorities for long-term energy models.</h2>
+      <p class="act-lead">Each priority changes how the demand profile enters the model, and each can be applied in the next national planning cycle.</p>
       <ol class="steps">
-        <li><span class="step-num">01</span><div><h3>Stop projecting today's profile forward</h3><p>Future profiles should be built from what electrification does to each end use; scaling a historical curve by annual growth keeps the old shape. The shape changes before the total does.</p></div></li>
-        <li><span class="step-num">02</span><div><h3>Build up from sectors and end uses</h3><p>At minimum, aggregate by sector. Better, go to end uses: a heat pump, an electric vehicle, a cement kiln and a data hall each bring a different shape, and each responds to a different policy.</p></div></li>
-        <li><span class="step-num">03</span><div><h3>Split flexible from inflexible demand</h3><p>Quantify the share that can move, then let the optimisation dispatch it at the timescale it can actually respond on. Aggregated flexibility is the resource; the load is the constraint.</p></div></li>
-        <li><span class="step-num">04</span><div><h3>Where data is thin, use proxies and test them</h3><p>International literature and open databases give usable shapes. The India cooling case in the report is built this way, with the assumptions stated and the result checked against the national curve.</p></div></li>
-        <li><span class="step-num">05</span><div><h3>Always run a range of profiles</h3><p>Several weather years, several electrification futures. That is what turns a single plan into a resource adequacy finding, a flexibility finding and a cost range.</p></div></li>
+        <li><span class="step-num">01</span><div><h3>Do not extrapolate the current profile</h3><p>Future profiles are best constructed from the effect of electrification on each end use. Scaling a historical curve by annual growth preserves the existing shape, and the shape changes before the total does.</p></div></li>
+        <li><span class="step-num">02</span><div><h3>Build from sectors and end uses</h3><p>Sector aggregation is the minimum. End-use detail is preferable: a heat pump, an electric vehicle, a cement kiln and a data centre each produce a different profile and respond to different policy instruments.</p></div></li>
+        <li><span class="step-num">03</span><div><h3>Separate flexible from inflexible demand</h3><p>Quantify the share of demand that can move, and allow the optimisation to dispatch it at the timescale on which it can respond. Aggregated flexibility is the resource; the underlying load is the constraint.</p></div></li>
+        <li><span class="step-num">04</span><div><h3>Use proxies where data are limited, and test them</h3><p>International literature and open databases provide usable profiles. The India cooling case is constructed on this basis, with assumptions stated and results checked against the national curve.</p></div></li>
+        <li><span class="step-num">05</span><div><h3>Test a range of profiles</h3><p>Several weather years and several electrification trajectories. This converts a single plan into a resource adequacy finding, a flexibility finding and a cost range.</p></div></li>
       </ol>
     </div>
   </div>
@@ -227,13 +228,13 @@
       <p class="act-kicker">What changes</p>
     </aside>
     <div class="act-body">
-      <h2>Timing sets the capacity credit, and the capacity credit sets the mix and the cost.</h2>
-      <p class="act-lead">The report's chain is short. The match between demand and renewable supply decides how much firm capacity a wind or solar fleet is credited with, and that credit moves the generation mix and the system cost.</p>
-      <p>The report puts no number on the size of that effect. It says where the effect comes from: the hourly match between demand and supply. Improve the match and more of the renewable fleet counts as firm, less storage is bought to cover a peak that never arrives, and the same reliability costs less.</p>
-      <p>The profile decides whether the future fleet is sized for an hour that happens or for an average that does not. That is its practical value, and it is why the shape now enters the capacity decision.</p>
+      <h2>Timing determines the capacity credit, and the capacity credit determines the mix and the cost.</h2>
+      <p class="act-lead">The analytical chain is direct. The temporal match between demand and renewable supply determines the firm capacity credited to a wind or solar fleet, and that credit affects the generation mix and system cost.</p>
+      <p>While the magnitude of the effect varies by national context, the mechanism is consistent: stronger temporal alignment between electricity demand and variable renewable generation. A closer match increases the share of the renewable fleet counted as firm and reduces the storage required to cover a peak that does not materialise.</p>
+      <p>The profile therefore determines whether the future fleet is sized for an hour that occurs or for an average that does not. This is its practical value, and the reason demand shape now enters resource adequacy, grid investment and least-cost capacity expansion.</p>
       <div class="act-actions">
-        <a class="btn btn-primary" href="https://electrifysimon.github.io/electrify-dashboard/" target="_blank" rel="noopener">Open the dashboard</a>
-        <a class="btn btn-ghost" href="#citation">Cite the report</a>
+        <a class="btn btn-primary" href="https://electrifysimon.github.io/electrify-dashboard/" target="_blank" rel="noopener">Explore interactive data</a>
+        <a class="btn btn-ghost" href="#citation">Cite this publication</a>
       </div>
     </div>
   </div>
@@ -243,10 +244,10 @@
   <div class="wrap cta-inner">
     <div class="cta-copy">
       <p class="label">Dashboard</p>
-      <h2>Every chart in this argument is open for inspection.</h2>
-      <p class="cta-lede">The dashboard holds the evidence behind the seven acts: hourly demand profiles, sector curves, residual load and the flexibility that balances it. Open it to follow a single hour through Germany's year, or to set the California evening ramp against the generation stacked beneath it.</p>
+      <h2>The underlying data are available for interactive exploration.</h2>
+      <p class="cta-lede">The interactive dashboard presents the evidence base of this publication: hourly demand profiles, sectoral curves, residual load and the flexibility that balances it. It allows a single hour in Germany's 2024 load profile to be followed through the year, or the California evening ramp to be examined against the generation stack beneath it.</p>
     </div>
-    <a class="btn btn-primary btn-lg" href="https://electrifysimon.github.io/electrify-dashboard/" target="_blank" rel="noopener">Open the dashboard</a>
+    <a class="btn btn-primary btn-lg" href="https://electrifysimon.github.io/electrify-dashboard/" target="_blank" rel="noopener">Explore interactive data</a>
   </div>
 </section>
 
@@ -267,6 +268,7 @@
   isbn      = {978-92-9260-766-1},
   url       = {https://www.irena.org/Publications/2026/Dec/Planning-for-electrification-with-renewables-The-evolving-role-of-electricity-demand-profiles}
 }</pre>
+        <p class="cite-apa"><strong>Suggested citation (APA):</strong> International Renewable Energy Agency (2026). <em>Planning for electrification with renewables: The evolving role of electricity demand profiles</em>. Abu Dhabi: IRENA. ISBN 978-92-9260-766-1.</p>
         <button class="btn btn-ghost btn-copy" id="copyCite">Copy BibTeX</button>
       </div>
       <div class="cite-aside">
@@ -282,20 +284,20 @@
     <p class="footmeta">Planning for electrification with renewables &middot; IRENA, December 2026</p>
     <div class="footgrid">
       <section>
-        <h4>Report</h4>
-        <p>IRENA (2026), Planning for electrification with renewables: The evolving role of electricity demand profiles, International Renewable Energy Agency, Abu Dhabi.</p>
+        <h4>Publication</h4>
+        <p>International Renewable Energy Agency (IRENA), Abu Dhabi, December 2026.<br>ISBN 978-92-9260-766-1.</p>
       </section>
       <section>
-        <h4>Data</h4>
-        <p>Hourly demand for Germany in 2024, the California duck curve, flexibility in the EU-27, and the sector profiles of buildings, transport, industry and data centres.</p>
+        <h4>Suggested citation</h4>
+        <p>IRENA (2026), <em>Planning for electrification with renewables: The evolving role of electricity demand profiles</em>, International Renewable Energy Agency, Abu Dhabi.</p>
       </section>
       <section>
-        <h4>Method</h4>
-        <p>Demand is reported hourly, by sector and season. Where a panel carries modelled output, the scenario is named.</p>
+        <h4>Topics</h4>
+        <p>Long-term energy scenarios &middot; Power system flexibility &middot; Electrification of end-use sectors &middot; Resource adequacy</p>
       </section>
       <section>
-        <h4>Machine-readable</h4>
-        <p><a href="data/pla.json">data/pla.json</a> carries every series on this page, keyed by report figure.</p>
+        <h4>Open data</h4>
+        <p><a href="data/pla.json">Download dataset (JSON)</a><br><a href="data/pla.csv">Download dataset (CSV)</a></p>
       </section>
     </div>
   </div>
@@ -313,6 +315,6 @@
 <script src="assets/data.js?v=26"></script>
 <script src="assets/contour.js?v=17"></script>
 <script src="assets/app.js?v=26"></script>
-<script src="assets/story.js?v=33"></script>
+<script src="assets/story.js?v=35"></script>
 </body>
 </html>
