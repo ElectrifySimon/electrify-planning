@@ -389,3 +389,22 @@ pre.bibtex{white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere}
 .nav-cta-ghost{background:transparent; color:var(--ink); border:1px solid #cbd5e1}
 .nav-cta-ghost:hover{background:#eef2f6; color:var(--ink)}
 @media (max-width:1080px){.nav-actions .nav-cta-ghost{display:none}}
+
+/* header: keep every label on one line, shrink gracefully before it crowds */
+.nav-wrap{gap:20px}
+.site-nav{gap:20px; flex-wrap:nowrap; min-width:0}
+.site-nav a{white-space:nowrap; font-size:14.5px}
+.nav-cta{white-space:nowrap; flex:0 0 auto}
+@media (max-width:1360px){
+  .site-nav{gap:15px}
+  .site-nav a{font-size:14px}
+  .nav-cta{font-size:13px; padding:9px 14px}
+}
+@media (max-width:1220px){
+  .site-nav{gap:11px}
+  .site-nav a{font-size:13.5px}
+  .nav-wrap{gap:14px}
+}
+@media (max-width:1120px){
+  .nav-actions .nav-cta-ghost{display:none}
+}
