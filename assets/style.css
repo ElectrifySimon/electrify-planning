@@ -372,3 +372,8 @@ a{color:var(--blue-ink)}
 @media (max-width:760px){
   .act-body .matrix-figure .fig-title{font-size:15px; line-height:1.3}
 }
+
+/* hero: two pills, one quiet download link beneath */
+.hero .btn-tertiary{background:none; border:0; box-shadow:none; padding:0; margin:2px 0 0;
+  color:var(--blue); font-weight:600; font-size:14.5px; text-decoration:underline; text-underline-offset:3px}
+.hero .btn-tertiary:hover{color:#0b5f86; background:none}
