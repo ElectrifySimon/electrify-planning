@@ -328,3 +328,21 @@ a{color:var(--blue-ink)}
 .fig-title{max-width:62ch; font-size:16px; line-height:1.32; letter-spacing:-.012em}
 .chart-title{max-width:66ch}
 @media (max-width:760px){ .fig-title{font-size:14.5px; line-height:1.3} }
+
+/* one type scale for every chart and infographic */
+.chart-head h3, #chartTitle, .fig-title, .matrix-figure .fig-title{
+  font-size:16px; font-weight:700; line-height:1.3; letter-spacing:-.012em;
+  color:#0f172a; max-width:none; margin:0 0 4px;
+}
+.chart-unit, #chartUnit, .fig-unit, .matrix-figure .fig-unit{
+  font-size:12.5px; line-height:1.45; color:#475569; max-width:none; margin:0 0 14px;
+}
+.fig-source, .chart-source, .matrix-figure .fig-source{
+  display:block; width:100%; max-width:none; box-sizing:border-box;
+  font-size:11px; line-height:1.5; color:#64748b;
+  margin:14px 0 0; padding-top:10px; border-top:1px solid var(--line, #e2e8f0);
+}
+.matrix-figure .matrix-scroll{margin-top:6px}
+@media (max-width:760px){
+  .chart-head h3, #chartTitle, .fig-title, .matrix-figure .fig-title{font-size:15px; line-height:1.3}
+}
