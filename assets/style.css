@@ -367,3 +367,8 @@ a{color:var(--blue-ink)}
   max-width:none; width:100%; display:block; font-size:11px; line-height:1.5; color:#64748b;
   margin:14px 0 0; padding-top:10px; border-top:1px solid #e2e8f0;
 }
+
+.sr-only{position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
+@media (max-width:760px){
+  .act-body .matrix-figure .fig-title{font-size:15px; line-height:1.3}
+}
