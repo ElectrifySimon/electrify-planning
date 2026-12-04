@@ -383,3 +383,4 @@ a{color:var(--blue-ink)}
 /* numbered method list: the step numbers are the only markers */
 ol.steps{list-style:none; padding-left:0}
 .cite-apa{font-size:14px; line-height:1.6; color:var(--ink-2); margin:14px 0 12px; max-width:70ch}
+pre.bibtex{white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere}
