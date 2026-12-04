@@ -102,7 +102,8 @@
       axisLabel: { color: MUTED, fontSize: 11, interval: 3 }
     };
     o.yAxis = {
-      type: 'value', name: 'GW', nameTextStyle: { color: MUTED, fontSize: 11, padding: [0, 0, 0, -26] },
+      type: 'value', name: 'GW', min: 0, max: 500, interval: 100,
+      nameTextStyle: { color: MUTED, fontSize: 11, padding: [0, 0, 0, -26] },
       axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: LINE } }
     };
     var phone = window.innerWidth < 760;
