@@ -384,3 +384,8 @@ a{color:var(--blue-ink)}
 ol.steps{list-style:none; padding-left:0}
 .cite-apa{font-size:14px; line-height:1.6; color:var(--ink-2); margin:14px 0 12px; max-width:70ch}
 pre.bibtex{white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere}
+
+.nav-actions{display:flex; align-items:center; gap:10px}
+.nav-cta-ghost{background:transparent; color:var(--ink); border:1px solid #cbd5e1}
+.nav-cta-ghost:hover{background:#eef2f6; color:var(--ink)}
+@media (max-width:1080px){.nav-actions .nav-cta-ghost{display:none}}
