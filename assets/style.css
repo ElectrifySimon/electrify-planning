@@ -361,3 +361,9 @@ a{color:var(--blue-ink)}
 @media (max-width:760px){
   .act-body .fig-title, .act-figure .fig-title{font-size:15px}
 }
+
+/* gallery source: beat .act-body p (max-width:66ch) so the rule spans the card */
+.act-body .chart-source, .act-body .chart-shell .chart-source{
+  max-width:none; width:100%; display:block; font-size:11px; line-height:1.5; color:#64748b;
+  margin:14px 0 0; padding-top:10px; border-top:1px solid #e2e8f0;
+}
