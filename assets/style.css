@@ -408,3 +408,8 @@ pre.bibtex{white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere}
 @media (max-width:1120px){
   .nav-actions .nav-cta-ghost{display:none}
 }
+
+/* breathing room between the last nav link and the action buttons */
+.nav-actions{margin-left:28px}
+@media (max-width:1360px){.nav-actions{margin-left:20px}}
+@media (max-width:1220px){.nav-actions{margin-left:14px}}
