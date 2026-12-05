@@ -427,3 +427,7 @@ pre.bibtex{white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere}
 .nav-cta:hover{background:#f4f7fa; border-color:#a9b6c7; color:var(--ink)}
 .nav-cta:focus-visible{outline:2px solid var(--blue); outline-offset:2px}
 .nav-cta{min-width:136px; justify-content:center}
+
+/* Header without the agency logo: the nav starts at the wrap edge, the actions hold the right. */
+.site-nav{margin-left:0}
+.nav-actions{margin-left:auto}
