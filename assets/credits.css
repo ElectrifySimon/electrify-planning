@@ -40,3 +40,8 @@ code{font:12.5px/1.5 var(--mono); background:var(--surface); border:1px solid va
   dl{grid-template-columns:1fr; gap:2px}
   dt{margin-top:8px}
 }
+
+[data-theme="dark"]{
+  --paper:#111110; --surface:#191917; --ink:#F2F0EA; --ink-2:#C9C6BC; --muted:#8E8B82;
+  --rule:#2A2A26; --blue:#6FB4D8;
+}
