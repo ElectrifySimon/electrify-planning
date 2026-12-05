@@ -431,3 +431,6 @@ pre.bibtex{white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere}
 /* Header without the agency logo: the nav starts at the wrap edge, the actions hold the right. */
 .site-nav{margin-left:0}
 .nav-actions{margin-left:auto}
+
+.footmeta .footlink{margin-left:14px; color:inherit; text-decoration:underline; text-underline-offset:2px}
+.footmeta .footlink:hover{color:#0073AB}
