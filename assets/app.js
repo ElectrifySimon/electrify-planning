@@ -11,18 +11,18 @@
      unit = what is measured, on which population, scientist style. */
   var META = {
     fig1: {
-      head: 'German demand runs from 37.7 GW to 81.5 GW across 8,784 hours, and the top of that range sets the fleet.',
+      head: 'Hourly demand profile for Germany in 2024.',
       unit: 'Gigawatts, hourly, 2024.',
       fig: 'Figure 1'
     },
     fig2: {
-      head: 'In a single June week German demand moves across a 36 GW band, so the annual average tells a planner almost nothing.',
+      head: 'Demand profile for a representative summer week in June 2024 in Germany.',
       unit: 'Gigawatts, hourly, one week in June 2024.',
       fig: 'Figure 2'
     },
     fig3ldc: {
-      head: 'Wind and solar push residual demand as low as 1.7 GW, yet for 99% of the year the system still serves more than 10 GW.',
-      unit: 'Gigawatts across 8,784 hours, sorted from highest, 2024.',
+      head: 'Load duration and residual load duration curves for Germany in 2024.',
+      unit: 'Gigawatts, all 8,760 hours sorted from highest, 2024.',
       fig: 'Figure 3'
     },
     fig4: {
@@ -300,43 +300,50 @@
     return o;
   }
 
-  var chart, current = 'fig1';
+  function initShell(shell) {
+    var el = shell.querySelector('.chart');
+    if (!el || !window.echarts) return null;
+    var tabs = Array.prototype.slice.call(shell.querySelectorAll('.tab'));
+    if (!tabs.length) return null;
+    var inst = echarts.init(el, null, { renderer: 'canvas' });
+    var titleEl = shell.querySelector('.chart-title');
+    var unitEl = shell.querySelector('.chart-unit');
+    var srcEl = shell.querySelector('.chart-source');
 
-  function render(key) {
-    var opt = build(key);
-    if (!opt) return;
-    chart.setOption(opt, true);
-    var m = META[key] || { head: '', unit: '', fig: '' };
-    document.getElementById('chartTitle').textContent = m.head;
-    document.getElementById('chartUnit').textContent = m.unit;
-    document.getElementById('chartSource').textContent = 'Source: ' + CITATION + ', ' + m.fig + '.';
-  }
+    function render(key) {
+      var opt = build(key);
+      if (!opt) return;
+      inst.setOption(opt, true);
+      var m = META[key] || { head: '', unit: '', fig: '' };
+      if (titleEl) titleEl.textContent = m.head;
+      if (unitEl) unitEl.textContent = m.unit;
+      if (srcEl) srcEl.textContent = 'Source: ' + CITATION + ', ' + m.fig + '.';
+    }
 
-  document.addEventListener('DOMContentLoaded', function () {
-    var el = document.getElementById('chart');
-    if (!el || !window.echarts) return;
-    chart = echarts.init(el, null, { renderer: 'canvas' });
-    render(current);
-
-    document.querySelectorAll('.tab').forEach(function (b) {
+    tabs.forEach(function (b) {
       b.addEventListener('click', function () {
-        document.querySelectorAll('.tab').forEach(function (x) {
-          x.classList.remove('is-active'); x.setAttribute('aria-selected', 'false');
-        });
+        tabs.forEach(function (x) { x.classList.remove('is-active'); x.setAttribute('aria-selected', 'false'); });
         b.classList.add('is-active'); b.setAttribute('aria-selected', 'true');
-        current = b.dataset.chart;
-        render(current);
-        requestAnimationFrame(function () { chart.resize(); });
+        render(b.dataset.chart);
+        requestAnimationFrame(function () { inst.resize(); });
       });
     });
 
-    var resize = function () { if (chart) chart.resize(); };
+    var active = shell.querySelector('.tab.is-active') || tabs[0];
+    render(active.dataset.chart);
+
+    var resize = function () { inst.resize(); };
     requestAnimationFrame(function () { resize(); requestAnimationFrame(resize); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(resize);
     window.addEventListener('load', resize);
-    window.addEventListener('resize', function () { resize(); render(current); });
+    window.addEventListener('resize', resize);
     if (window.ResizeObserver) { new ResizeObserver(resize).observe(el); }
     setTimeout(resize, 600);
+    return inst;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('.chart-shell'), initShell);
 
     var hdr = document.getElementById('siteHeader');
     var onScroll = function () { if (hdr) hdr.classList.toggle('is-stuck', window.scrollY > 8); };
