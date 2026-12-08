@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credits</title>
+<meta name="description" content="Publication details, authorship, third-party components and terms of use.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/credits.css">
+</head>
+<body>
+<main class="wrap">
+  <a class="back" href="./">&larr; Back to the report</a>
+  <h1>Credits</h1>
+
+  <section>
+    <h2>Publication</h2>
+    <dl>
+      <dt>Title</dt><dd>Planning for electrification with renewables: The evolving role of electricity demand profiles</dd>
+      <dt>Publisher</dt><dd>International Renewable Energy Agency (IRENA)</dd>
+      <dt>Place and date</dt><dd>Abu Dhabi, December 2026</dd>
+      <dt>ISBN</dt><dd>978-92-9260-766-1</dd>
+      <dt>Copyright</dt><dd>&copy; IRENA 2026</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Authorship and production</h2>
+    <p>These pages present material from the publication named above. Authorship of the publication is
+    credited in its acknowledgements.</p>
+    <p>Concept, editorial work, design and front-end development of these pages: Strategic Infrastructure
+    unit, IRENA.</p>
+  </section>
+
+  <section>
+    <h2>Data and figures</h2>
+    <p>All figures presented here are computed from the dataset underlying the publication. They are
+    computed for presentation and are not a substitute for the tables and annexes of the publication.</p>
+  </section>
+
+  <section>
+    <h2>Third-party components</h2>
+    <dl class="components">
+      <dt>Apache ECharts 6.1.0</dt><dd>Apache License 2.0. Copyright The Apache Software Foundation.
+        Vendored unmodified. The NOTICE required by section 4(d) is reproduced at <code>NOTICE</code>;
+        the licence text is at <code>LICENSES/Apache-2.0.txt</code>.</dd>
+      <dt>Figtree</dt><dd>SIL Open Font License 1.1. Copyright 2022 The Figtree Project Authors.
+        Microsite and dashboard.</dd>
+      <dt>JetBrains Mono</dt><dd>SIL Open Font License 1.1. Copyright 2020 The JetBrains Mono Project Authors. Microsite only.</dd>
+      
+    </dl>
+    <p>The typefaces are requested at runtime from Google Fonts, which involves the transmission of the
+    visitor's IP address to Google. No font binary is redistributed with these pages.</p>
+  </section>
+
+  <section>
+    <h2>Terms of use</h2>
+    <p><strong>Text, charts and figures.</strong> Material from the publication may be reused with
+    attribution to the publication. Unless otherwise stated, material in the publication may be freely
+    used, shared, copied, reproduced, printed and stored, provided that appropriate acknowledgement is
+    given to IRENA as the source and copyright holder. Material attributed to third parties may be subject
+    to separate terms.</p>
+    <p><strong>Page code.</strong> The code of these pages is not released for reuse.</p>
+    <p><strong>Permissions.</strong> Requests to reproduce material are addressed to IRENA as publisher.</p>
+  </section>
+
+  <section>
+    <h2>Suggested citation</h2>
+    <p class="cite">IRENA (2026), Planning for electrification with renewables: The evolving role of
+    electricity demand profiles, International Renewable Energy Agency, Abu Dhabi. ISBN 978-92-9260-766-1.</p>
+  </section>
+
+
+  <p class="foot"><span>Credits, December 2026</span><span>Version 1.0</span></p>
+</main>
+<script>
+  (function(){
+    var t = new URLSearchParams(location.search).get('theme');
+    if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+  })();
+</script>
+</body>
+</html>
